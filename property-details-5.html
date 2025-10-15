@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Arabian Ranches Villa | Black Field Properties</title>
+<link rel="stylesheet" href="style.css">
+<style>.slider{position:relative;overflow:hidden;border-radius:12px;height:550px;}
+.slides{display:flex;transition:transform 0.8s ease-in-out;}
+.slides img{width:100%;height:550px;object-fit:cover;}
+.slider-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.6);color:#d4af37;border:none;font-size:2rem;padding:0 15px;border-radius:50%;cursor:pointer;}
+.prev{left:20px;} .next{right:20px;}</style>
+</head>
+<body>
+<section class="hero-section" style="background:url('https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg') center/cover;">
+  <div class="hero-overlay"><h1>Arabian Ranches Villa</h1><p>Tranquil family luxury with lush gardens and golf community access.</p></div>
+</section>
+
+<section class="section-card">
+  <div class="site-width">
+    <div class="slider">
+    <div class="slides">
+        <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg" alt="Arabian Ranches villa exterior with garden">
+        <img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg" alt="Spacious living area with garden views">
+        <img src="https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg" alt="Private pool and terrace area">
+      </div>
+      <button class="slider-btn prev">&#10094;</button><button class="slider-btn next">&#10095;</button>
+    </div>
+    <h2>Overview</h2>
+    <p>This villa features spacious interiors, private pool, and direct access to Arabian Ranches Golf Club — perfect for families.</p>
+    <ul><li><strong>Bedrooms:</strong> 5</li><li><strong>Bathrooms:</strong> 6</li><li><strong>Price:</strong> AED 7,500,000</li></ul>
+  </div>
+</section>
+
+<section class="map-section"><iframe src="https://www.google.com/maps?q=arabian+ranches+dubai&output=embed" width="100%" height="400"></iframe></section>
+<script>
+const s2=document.querySelector('.slides'),im2=document.querySelectorAll('.slides img'),nx2=document.querySelector('.next'),pr2=document.querySelector('.prev');
+let i2=0;function sl2(k){i2=(k+im2.length)%im2.length;s2.style.transform=`translateX(${-i2*100}%)`;}
+nx2.onclick=()=>sl2(i2+1);pr2.onclick=()=>sl2(i2-1);setInterval(()=>sl2(i2+1),4000);
+</script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Field Properties | Luxury Real Estate Dubai</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="site-width header-inner">
+            <a href="index.html">
+                <img src="logo.png" alt="Black Field Properties Logo" class="logo">
+            </a>
+
+            <button class="nav-toggle" aria-label="toggle menu">☰</button>
+
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="listings.html">Listings</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- ✅ Updated Calendly Button -->
+            <a href="https://calendly.com/techie-avan/30min" target="_blank" class="call-btn">🗓️ Book a Meeting</a>
+        </div>
+    </header>
+
+   <!-- ===== HERO SECTION ===== -->
+<section class="hero-section" style="background: url('https://cdn.pixabay.com/photo/2014/07/10/17/18/large-home-389271_1280.jpg') center/cover no-repeat; height: 90vh; display: flex; align-items: center; justify-content: center; position: relative;">
+    <div class="hero-overlay">
+        <h1>Luxury Real Estate in Dubai</h1>
+        <p>Experience world-class living with Black Field Properties — your trusted partner in premium property investments.</p>
+        <a href="listings.html" class="btn">Explore Listings</a>
+    </div>
+</section>
+
+
+    <!-- ===== FEATURED LISTINGS ===== -->
+    <section class="section-card dark-bg">
+        <div class="site-width">
+            <h2 class="section-title">Featured Listings</h2>
+            <div class="listings-grid">
+
+                <div class="listing-card">
+                    <img src="https://images.pexels.com/photos/261146/pexels-photo-261146.jpeg"
+                        alt="Palm Jumeirah Villa">
+                    <div class="listing-info">
+                        <h3>Luxury Villa – Palm Jumeirah</h3>
+                        <p>5 Bed • Private Beach • Infinity Pool</p>
+                        <a href="listings.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <div class="listing-card">
+                    <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg"
+                        alt="Downtown Penthouse">
+                    <div class="listing-info">
+                        <h3>Penthouse – Downtown Dubai</h3>
+                        <p>4 Bed • Skyline View • Concierge Service</p>
+                        <a href="listings.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <div class="listing-card">
+                    <img src="https://images.pexels.com/photos/259962/pexels-photo-259962.jpeg" alt="Marina Apartment">
+                    <div class="listing-info">
+                        <h3>Residence – Dubai Marina</h3>
+                        <p>2 Bed • Marina View • Gym Access</p>
+                        <a href="listings.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DUBAI GALLERY ===== -->
+    <section class="section-card gallery-section" style="padding-bottom:40px;">
+        <div class="site-width">
+            <h2 class="section-title">Explore Dubai</h2>
+            <p style="color:#ccc; text-align:center; max-width:900px; margin:0.5rem auto 1.5rem;">A curated gallery showcasing Dubai’s iconic skylines, beaches, marinas, and luxury living. Click any image to view full size.</p>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Reduced set of larger Dubai images (lazy-loaded) -->
+                <figure class="gallery-item large"><img loading="lazy" src="https://images.pexels.com/photos/3137064/pexels-photo-3137064.jpeg" alt="Burj Khalifa and Downtown Dubai skyline at dusk"></figure>
+                <figure class="gallery-item large"><img loading="lazy" src="https://images.pexels.com/photos/261187/pexels-photo-261187.jpeg" alt="Aerial view of Palm Jumeirah"></figure>
+                <figure class="gallery-item large"><img loading="lazy" src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg" alt="Dubai Marina skyline and yachts"></figure>
+                <figure class="gallery-item large"><img loading="lazy" src="https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg" alt="Jumeirah beach sunset with palms"></figure>
+                <figure class="gallery-item large"><img loading="lazy" src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg" alt="Downtown Dubai modern skyline"></figure>
+                <figure class="gallery-item large"><img loading="lazy" src="https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg" alt="Dubai skyline night view with lights"></figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close">✕</button>
+        <button class="lightbox-prev" aria-label="Previous">‹</button>
+        <div class="lightbox-content"><img src="" alt="" id="lightboxImg"></div>
+        <button class="lightbox-next" aria-label="Next">›</button>
+    </div>
+
+    <!-- ===== CALL TO ACTION ===== -->
+    <section class="cta-section">
+        <div class="site-width">
+            <h2>Looking for Your Next Luxury Investment?</h2>
+            <p>Let our experts help you find the perfect property in Dubai’s most exclusive communities.</p>
+            <a href="https://calendly.com/techie-avan/30min" target="_blank" class="call-btn">🗓️ Book a Meeting</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="site-width footer-content">
+            <div class="footer-section">
+                <img src="logo.png" alt="Black Field Logo" style="width:120px;margin-bottom:10px;">
+                <p style="color:#ccc;">Your trusted partner in luxury real estate investments and property management.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="listings.html">Listings</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li><a href="#">+971 58 535 9332</a></li>
+                    <li><a href="#">info@blackfield.com</a></li>
+                    <li><a href="#">Dubai, United Arab Emirates</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 Black Field Properties. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        /* Gallery grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 18px;
+            align-items: stretch;
+        }
+        .gallery-item { overflow: hidden; border-radius: 12px; }
+        .gallery-item.large img { height: 420px; }
+        .gallery-item img { width: 100%; object-fit: cover; display: block; transition: transform .28s ease; }
+        .gallery-item:hover img { transform: scale(1.04); }
+        @media(min-width:900px){
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+            .gallery-item.large img { height: 520px; }
+        }
+
+        /* Lightbox */
+        .lightbox { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,0.9); z-index:1000; }
+        .lightbox[aria-hidden="false"] { display: flex; }
+        .lightbox-content { max-width: 90%; max-height: 85%; }
+        .lightbox-content img { max-width:100%; max-height:100%; border-radius:8px; box-shadow: 0 10px 40px rgba(0,0,0,0.6); }
+        .lightbox-close, .lightbox-prev, .lightbox-next { position: absolute; background: rgba(0,0,0,0.4); color:#fff; border:none; padding:10px 14px; border-radius:6px; cursor:pointer; font-size:1.2rem; }
+        .lightbox-close { top: 22px; right: 22px; }
+        .lightbox-prev { left: 22px; }
+        .lightbox-next { right: 22px; }
+        @media (max-width:600px){ .lightbox-prev, .lightbox-next { display:none; } }
+    </style>
+
+    <script>
+        (function(){
+            const grid = document.getElementById('galleryGrid');
+            const images = Array.from(grid.querySelectorAll('img'));
+            const lightbox = document.getElementById('lightbox');
+            const lbImg = document.getElementById('lightboxImg');
+            const closeBtn = document.querySelector('.lightbox-close');
+            const prevBtn = document.querySelector('.lightbox-prev');
+            const nextBtn = document.querySelector('.lightbox-next');
+            let current = 0;
+
+            function openAt(index){
+                current = index;
+                lbImg.src = images[current].src;
+                lbImg.alt = images[current].alt || '';
+                lightbox.setAttribute('aria-hidden','false');
+            }
+
+            function close(){ lightbox.setAttribute('aria-hidden','true'); }
+            function next(){ openAt((current+1) % images.length); }
+            function prev(){ openAt((current-1+images.length) % images.length); }
+
+            images.forEach((img, i) => img.addEventListener('click', () => openAt(i)));
+            closeBtn.addEventListener('click', close);
+            nextBtn.addEventListener('click', next);
+            prevBtn.addEventListener('click', prev);
+            lightbox.addEventListener('click', (e)=>{ if(e.target === lightbox) close(); });
+            document.addEventListener('keydown', (e)=>{ if(lightbox.getAttribute('aria-hidden')==='false'){ if(e.key==='Escape') close(); if(e.key==='ArrowRight') next(); if(e.key==='ArrowLeft') prev(); }});
+        })();
+    </script>
+</body>
+
+</html>

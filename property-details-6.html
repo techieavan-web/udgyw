@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Jumeirah Beach Mansion | Black Field Properties</title>
+<link rel="stylesheet" href="style.css">
+<style>.slider{position:relative;overflow:hidden;border-radius:12px;height:550px;}
+.slides{display:flex;transition:transform 0.8s ease-in-out;}
+.slides img{width:100%;height:550px;object-fit:cover;}
+.slider-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.6);color:#d4af37;border:none;font-size:2rem;padding:0 15px;border-radius:50%;cursor:pointer;}
+.prev{left:20px;} .next{right:20px;}</style>
+</head>
+<body>
+<section class="hero-section" style="background:url('https://images.pexels.com/photos/261327/pexels-photo-261327.jpeg') center/cover;">
+  <div class="hero-overlay"><h1>Jumeirah Beach Mansion</h1><p>Ultimate coastal luxury steps away from the Arabian Gulf.</p></div>
+</section>
+
+<section class="section-card">
+  <div class="site-width">
+    <div class="slider">
+      <div class="slides">
+        <img src="https://images.pexels.com/photos/261327/pexels-photo-261327.jpeg" alt="Jumeirah Beach mansion exterior and private beach access">
+        <img src="https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg" alt="Luxury pool area with sea view">
+        <img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg" alt="Interior living room with coastal design">
+      </div>
+      <button class="slider-btn prev">&#10094;</button><button class="slider-btn next">&#10095;</button>
+    </div>
+    <h2>Overview</h2>
+    <p>Located in the heart of Jumeirah, this mansion offers private beach access, infinity pool, and curated interiors.</p>
+    <ul><li><strong>Bedrooms:</strong> 7</li><li><strong>Bathrooms:</strong> 9</li><li><strong>Price:</strong> AED 40,000,000</li></ul>
+  </div>
+</section>
+
+<section class="map-section"><iframe src="https://www.google.com/maps?q=jumeirah+beach+dubai&output=embed" width="100%" height="400"></iframe></section>
+<script>
+const s3=document.querySelector('.slides'),im3=document.querySelectorAll('.slides img'),nx3=document.querySelector('.next'),pr3=document.querySelector('.prev');
+let i3=0;function sl3(k){i3=(k+im3.length)%im3.length;s3.style.transform=`translateX(${-i3*100}%)`;}
+nx3.onclick=()=>sl3(i3+1);pr3.onclick=()=>sl3(i3-1);setInterval(()=>sl3(i3+1),4000);
+</script>
+</body>
+</html>

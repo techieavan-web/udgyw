@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palm Jumeirah Villa | Black Field Properties</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== SIMPLE SLIDER ===== */
+        .slider {
+            position: relative;
+            max-width: 100%;
+            height: 550px;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .slides {
+            display: flex;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+            border-radius: 0;
+        }
+
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.6);
+            color: #d4af37;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            padding: 0 15px;
+            border-radius: 50%;
+            transition: background 0.3s;
+        }
+
+        .slider-btn:hover {
+            background: rgba(212, 175, 55, 0.8);
+            color: #000;
+        }
+
+        .prev {
+            left: 20px;
+        }
+
+        .next {
+            right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="site-width header-inner">
+            <a href="index.html"><img src="logo.png" alt="Black Field Properties Logo" class="logo"></a>
+            <button class="nav-toggle" aria-label="toggle menu">☰</button>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="listings.html" class="active">Listings</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="https://wa.me/971501234567" target="_blank" class="call-btn">Get in Touch</a>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero-section"
+        style="background:url('https://images.pexels.com/photos/261327/pexels-photo-261327.jpeg') center/cover no-repeat;">
+        <div class="hero-overlay">
+            <h1>Palm Jumeirah Villa</h1>
+            <p>An architectural masterpiece on Dubai’s iconic Palm Jumeirah — where opulence meets serenity.</p>
+        </div>
+    </section>
+
+    <!-- ===== PROPERTY DETAILS ===== -->
+    <section class="section-card">
+        <div class="site-width property-details">
+
+            <!-- SLIDER -->
+            <div class="slider">
+                <div class="slides">
+                    <img src="https://images.pexels.com/photos/261327/pexels-photo-261327.jpeg" alt="Palm Jumeirah villa exterior and private beach">
+                    <img src="https://images.pexels.com/photos/1571459/pexels-photo-1571459.jpeg" alt="Luxury living room with sea view">
+                    <img src="https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg" alt="Private infinity pool overlooking the gulf">
+                    <img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg" alt="Elegant bedroom with large windows">
+                </div>
+                <button class="slider-btn prev">&#10094;</button>
+                <button class="slider-btn next">&#10095;</button>
+            </div>
+
+            <!-- Overview -->
+            <div class="property-overview">
+                <h2>Overview</h2>
+                <p>This Palm Jumeirah villa blends unmatched luxury with timeless elegance. With direct beachfront
+                    access, private infinity pools, and panoramic views of the Arabian Gulf, it represents Dubai’s
+                    finest living experience.</p>
+                <ul class="property-info">
+                    <li><strong>Location:</strong> Palm Jumeirah</li>
+                    <li><strong>Bedrooms:</strong> 6</li>
+                    <li><strong>Bathrooms:</strong> 8</li>
+                    <li><strong>Size:</strong> 12,500 sq.ft</li>
+                    <li><strong>Price:</strong> AED 32,000,000</li>
+                </ul>
+            </div>
+
+            <!-- Highlights -->
+            <div class="property-highlights">
+                <h2>Highlights</h2>
+                <ul>
+                    <li>Private beachfront and dock access</li>
+                    <li>Luxury Italian interiors and marble finishes</li>
+                    <li>Smart home system with climate control</li>
+                    <li>Infinity pool overlooking Dubai skyline</li>
+                    <li>24/7 private security and concierge</li>
+                </ul>
+            </div>
+
+            <!-- CTA -->
+            <div class="property-cta">
+                <h2>Interested in This Property?</h2>
+                <p>Our luxury advisors will schedule your private viewing at your convenience.</p>
+                <a href="contact.html" class="btn">Request a Private Viewing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="map-section">
+        <div class="site-width">
+            <h2 style="text-align:center;">Location</h2>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115819.8966444059!2d55.10100271070745!3d25.11331091176286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f14b0234c3cc9%3A0x9b8e0c4e26760f8!2sPalm%20Jumeirah!5e0!3m2!1sen!2sae!4v1696863876681!5m2!1sen!2sae"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="site-width footer-content">
+            <div class="footer-section">
+                <img src="logo.png" alt="Black Field Logo" style="width:120px;margin-bottom:10px;">
+                <p style="color:#ccc;">Your trusted partner in luxury real estate investments and property management.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="listings.html">Listings</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li><a href="#">+971 58 535 9332</a></li>
+                    <li><a href="#">info@blackfield.com</a></li>
+                    <li><a href="#">Capital Golden Tower, Office 903, Dubai</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">© 2025 Black Field Properties. All Rights Reserved.</div>
+    </footer>
+
+    <script>
+        // ===== SIMPLE SLIDER SCRIPT =====
+        const slides = document.querySelector('.slides');
+        const images = document.querySelectorAll('.slides img');
+        const next = document.querySelector('.next');
+        const prev = document.querySelector('.prev');
+        let index = 0;
+
+        function showSlide(i) {
+            index = (i + images.length) % images.length;
+            slides.style.transform = `translateX(${-index * 100}%)`;
+        }
+
+        next.addEventListener('click', () => showSlide(index + 1));
+        prev.addEventListener('click', () => showSlide(index - 1));
+
+        setInterval(() => showSlide(index + 1), 4000);
+    </script>
+
+</body>
+
+</html>

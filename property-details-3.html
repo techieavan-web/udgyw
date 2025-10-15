@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Downtown Dubai Penthouse | Black Field Properties</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .slider {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            height: 550px;
+        }
+
+        .slides {
+            display: flex;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+        }
+
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.6);
+            color: #d4af37;
+            border: none;
+            font-size: 2rem;
+            padding: 0 15px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .prev {
+            left: 20px;
+        }
+
+        .next {
+            right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero-section"
+        style="background:url('https://images.pexels.com/photos/3137064/pexels-photo-3137064.jpeg') center/cover;">
+        <div class="hero-overlay">
+            <h1>Downtown Dubai Penthouse</h1>
+            <p>Breathtaking Burj Khalifa views in Dubai’s vibrant heart.</p>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <div class="site-width">
+            <div class="slider">
+                <div class="slides">
+                    <img src="https://images.pexels.com/photos/3137064/pexels-photo-3137064.jpeg" alt="Burj Khalifa and Downtown skyline view">
+                    <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg" alt="Penthouse interior with luxury finishes">
+                    <img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg" alt="Terrace and skyline panorama">
+                </div>
+                <button class="slider-btn prev">&#10094;</button>
+                <button class="slider-btn next">&#10095;</button>
+            </div>
+            <h2>Overview</h2>
+            <p>This 5-bedroom penthouse offers unmatched skyline views, smart home tech, and a private sky terrace with
+                pool.</p>
+            <ul>
+                <li><strong>Location:</strong> Burj Khalifa Boulevard</li>
+                <li><strong>Bedrooms:</strong> 5</li>
+                <li><strong>Price:</strong> AED 25,000,000</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="map-section"><iframe src="https://www.google.com/maps?q=downtown+dubai&output=embed" width="100%"
+            height="400"></iframe></section>
+    <script>
+        const s = document.querySelector('.slides'), imgs = document.querySelectorAll('.slides img'), n = document.querySelector('.next'), p = document.querySelector('.prev');
+        let i = 0; function sh(k) { i = (k + imgs.length) % imgs.length; s.style.transform = `translateX(${-i * 100}%)`; }
+        n.onclick = () => sh(i + 1); p.onclick = () => sh(i - 1); setInterval(() => sh(i + 1), 4000);
+    </script>
+</body>
+
+</html>

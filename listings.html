@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listings | Black Field Properties</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a href="index.html"><img src="logo.png" alt="Black Field Properties Logo" class="logo"></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="listings.html" class="active">Listings</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="https://calendly.com/techie-avan/30min" target="_blank" class="call-btn">🗓️ Book a Meeting</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-section"
+    style="background:url('https://images.pexels.com/photos/259962/pexels-photo-259962.jpeg') center/cover no-repeat;">
+    <div class="hero-overlay">
+      <h1>Luxury Listings</h1>
+      <p>Find your dream property in Dubai’s most prestigious locations.</p>
+    </div>
+  </section>
+
+  <!-- 🔍 FILTER BAR -->
+  <div class="filter-bar">
+    <select id="location">
+  <option value="">Location</option>
+  <option value="Al Awir">Al Awir</option>
+  <option value="Al Aweer">Al Aweer</option>
+  <option value="Al Badaa">Al Badaa</option>
+  <option value="Al Baraha">Al Baraha</option>
+  <option value="Al Barari">Al Barari</option>
+  <option value="Al Barsha">Al Barsha</option>
+  <option value="Al Barsha 1">Al Barsha 1</option>
+  <option value="Al Barsha 2">Al Barsha 2</option>
+  <option value="Al Barsha 3">Al Barsha 3</option>
+  <option value="Al Barsha Heights">Al Barsha Heights</option>
+  <option value="Al Barsha Heights (Tecom)">Al Barsha Heights (Tecom)</option>
+  <option value="Al Barsha South">Al Barsha South</option>
+  <option value="Al Barsha South 1">Al Barsha South 1</option>
+  <option value="Al Barsha South 2">Al Barsha South 2</option>
+  <option value="Al Barsha South 3">Al Barsha South 3</option>
+  <option value="Al Furjan">Al Furjan</option>
+  <option value="Al Garhoud">Al Garhoud</option>
+  <option value="Al Habtoor City">Al Habtoor City</option>
+  <option value="Al Hamriya">Al Hamriya</option>
+  <option value="Al Hudaiba">Al Hudaiba</option>
+  <option value="Al Jaddaf">Al Jaddaf</option>
+  <option value="Al Jafiliya">Al Jafiliya</option>
+  <option value="Al Khail Heights">Al Khail Heights</option>
+  <option value="Al Khawaneej">Al Khawaneej</option>
+  <option value="Al Khawaneej 1">Al Khawaneej 1</option>
+  <option value="Al Khawaneej 2">Al Khawaneej 2</option>
+  <option value="Al Manara">Al Manara</option>
+  <option value="Al Mamzar">Al Mamzar</option>
+  <option value="Al Mankhool">Al Mankhool</option>
+  <option value="Al Mina">Al Mina</option>
+  <option value="Al Mizhar">Al Mizhar</option>
+  <option value="Al Mizhar 1">Al Mizhar 1</option>
+  <option value="Al Mizhar 2">Al Mizhar 2</option>
+  <option value="Al Mizhar 3">Al Mizhar 3</option>
+  <option value="Al Muraqqabat">Al Muraqqabat</option>
+  <option value="Al Nahda">Al Nahda</option>
+  <option value="Al Qouz">Al Qouz</option>
+  <option value="Al Qouz 1">Al Qouz 1</option>
+  <option value="Al Qouz 2">Al Qouz 2</option>
+  <option value="Al Qouz 3">Al Qouz 3</option>
+  <option value="Al Qouz 4">Al Qouz 4</option>
+  <option value="Al Qouz Industrial Area">Al Qouz Industrial Area</option>
+  <option value="Al Qusais">Al Qusais</option>
+  <option value="Al Qusais Industrial Area">Al Qusais Industrial Area</option>
+  <option value="Al Rashidiya">Al Rashidiya</option>
+  <option value="Al Rigga">Al Rigga</option>
+  <option value="Al Safa">Al Safa</option>
+  <option value="Al Safouh">Al Safouh</option>
+  <option value="Al Sufouh">Al Sufouh</option>
+  <option value="Al Sufouh 1">Al Sufouh 1</option>
+  <option value="Al Sufouh 2">Al Sufouh 2</option>
+  <option value="Al Shindagha">Al Shindagha</option>
+  <option value="Al Souk Al Kabir">Al Souk Al Kabir</option>
+  <option value="Al Twar">Al Twar</option>
+  <option value="Al Twar 1">Al Twar 1</option>
+  <option value="Al Twar 2">Al Twar 2</option>
+  <option value="Al Twar 3">Al Twar 3</option>
+  <option value="Al Warqa">Al Warqa</option>
+  <option value="Al Warqaa 1">Al Warqaa 1</option>
+  <option value="Al Warqaa 2">Al Warqaa 2</option>
+  <option value="Al Warqaa 3">Al Warqaa 3</option>
+  <option value="Al Warqaa 4">Al Warqaa 4</option>
+  <option value="Al Warqaa 5">Al Warqaa 5</option>
+  <option value="Arabian Ranches">Arabian Ranches</option>
+  <option value="Barsha Heights">Barsha Heights</option>
+  <option value="Bluewaters Island">Bluewaters Island</option>
+  <option value="Bur Dubai">Bur Dubai</option>
+  <option value="City Walk">City Walk</option>
+  <option value="Deira">Deira</option>
+  <option value="Discovery Gardens">Discovery Gardens</option>
+  <option value="Dubai Creek Harbour">Dubai Creek Harbour</option>
+  <option value="Dubai Design District">Dubai Design District</option>
+  <option value="Dubai Festival City">Dubai Festival City</option>
+  <option value="Dubai Healthcare City">Dubai Healthcare City</option>
+  <option value="Dubai Hills Estate">Dubai Hills Estate</option>
+  <option value="Dubai Industrial Park">Dubai Industrial Park</option>
+  <option value="Dubai International Financial Centre">Dubai International Financial Centre</option>
+  <option value="Dubai Investment Park">Dubai Investment Park</option>
+  <option value="Dubai Investment Park 1">Dubai Investment Park 1</option>
+  <option value="Dubai Investment Park 10">Dubai Investment Park 10</option>
+  <option value="Dubai Investment Park 11">Dubai Investment Park 11</option>
+  <option value="Dubai Investment Park 12">Dubai Investment Park 12</option>
+  <option value="Dubai Investment Park 13">Dubai Investment Park 13</option>
+  <option value="Dubai Investment Park 14">Dubai Investment Park 14</option>
+  <option value="Dubai Investment Park 15">Dubai Investment Park 15</option>
+  <option value="Dubai Investment Park 16">Dubai Investment Park 16</option>
+  <option value="Dubai Investment Park 17">Dubai Investment Park 17</option>
+  <option value="Dubai Investment Park 18">Dubai Investment Park 18</option>
+  <option value="Dubai Investment Park 19">Dubai Investment Park 19</option>
+  <option value="Dubai Investment Park 2">Dubai Investment Park 2</option>
+  <option value="Dubai Investment Park 20">Dubai Investment Park 20</option>
+  <option value="Dubai Investment Park 3">Dubai Investment Park 3</option>
+  <option value="Dubai Investment Park 4">Dubai Investment Park 4</option>
+  <option value="Dubai Investment Park 5">Dubai Investment Park 5</option>
+  <option value="Dubai Investment Park 6">Dubai Investment Park 6</option>
+  <option value="Dubai Investment Park 7">Dubai Investment Park 7</option>
+  <option value="Dubai Investment Park 8">Dubai Investment Park 8</option>
+  <option value="Dubai Investment Park 9">Dubai Investment Park 9</option>
+  <option value="Dubai Land">Dubai Land</option>
+  <option value="Dubai Marina">Dubai Marina</option>
+  <option value="Dubai Maritime City">Dubai Maritime City</option>
+  <option value="Dubai Production City">Dubai Production City</option>
+  <option value="Dubai Science Park">Dubai Science Park</option>
+  <option value="Dubai Silicon Oasis">Dubai Silicon Oasis</option>
+  <option value="Dubai South">Dubai South</option>
+  <option value="Dubai Sports City">Dubai Sports City</option>
+  <option value="Dubai Studio City">Dubai Studio City</option>
+  <option value="Dubai World Central">Dubai World Central</option>
+  <option value="Downtown Dubai">Downtown Dubai</option>
+  <option value="Emaar Beachfront">Emaar Beachfront</option>
+  <option value="Emirates Hills">Emirates Hills</option>
+  <option value="Green Community">Green Community</option>
+  <option value="International City">International City</option>
+  <option value="Jebel Ali">Jebel Ali</option>
+  <option value="Jumeirah">Jumeirah</option>
+  <option value="Jumeirah Beach Residence">Jumeirah Beach Residence</option>
+  <option value="Jumeirah Golf Estates">Jumeirah Golf Estates</option>
+  <option value="Jumeirah Islands">Jumeirah Islands</option>
+  <option value="Jumeirah Lake Towers">Jumeirah Lake Towers</option>
+  <option value="Jumeirah Park">Jumeirah Park</option>
+  <option value="Jumeirah Village Circle">Jumeirah Village Circle</option>
+  <option value="Meydan">Meydan</option>
+  <option value="Mirdif">Mirdif</option>
+  <option value="Motor City">Motor City</option>
+  <option value="Mudon">Mudon</option>
+  <option value="Palm Jumeirah">Palm Jumeirah</option>
+  <option value="Remraam">Remraam</option>
+  <option value="Serena">Serena</option>
+  <option value="The Lakes">The Lakes</option>
+  <option value="The Meadows">The Meadows</option>
+  <option value="The Springs">The Springs</option>
+  <option value="The Villa">The Villa</option>
+  <option value="Town Square">Town Square</option>
+  <option value="Umm Suqeim">Umm Suqeim</option>
+    </select>
+
+    <select id="bedrooms">
+      <option value="">Bedrooms</option>
+      <option value="Studio">Studio</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+    </select>
+
+    <input type="number" id="min-size" placeholder="Min Size (sq.ft)">
+    <input type="number" id="max-size" placeholder="Max Size (sq.ft)">
+    <input type="number" id="min-price" placeholder="Min Price (AED)">
+    <input type="number" id="max-price" placeholder="Max Price (AED)">
+    <button id="search-btn">Search</button>
+  </div>
+
+  <!-- Property Listings -->
+  <section class="section-card">
+    <div class="site-width listings-grid" id="propertyGrid">
+
+      <!-- Each card now includes data attributes -->
+      <div class="listing-card" data-location="Dubai Marina" data-bedrooms="5" data-size="8000" data-price="15000000">
+        <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg" alt="">
+        <div class="listing-info">
+          <h2>Dubai Marina Penthouse</h2>
+          <p>5 Bed • 7 Bath • 8,000 sq.ft</p>
+          <p class="price">AED 15,000,000</p>
+          <a href="property-details-1.html" class="btn-small">View Details</a>
+        </div>
+      </div>
+
+      <div class="listing-card" data-location="Palm Jumeirah" data-bedrooms="6" data-size="12500" data-price="32000000">
+        <img src="https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg" alt="">
+        <div class="listing-info">
+          <h2>Palm Jumeirah Villa</h2>
+          <p>6 Bed • 8 Bath • 12,500 sq.ft</p>
+          <p class="price">AED 32,000,000</p>
+          <a href="property-details-2.html" class="btn-small">View Details</a>
+        </div>
+      </div>
+
+      <div class="listing-card" data-location="Downtown Dubai" data-bedrooms="3" data-size="3200" data-price="7500000">
+        <img src="https://images.pexels.com/photos/4393911/pexels-photo-4393911.jpeg" alt="">
+        <div class="listing-info">
+          <h2>Downtown Dubai Sky Residence</h2>
+          <p>3 Bed • 4 Bath • 3,200 sq.ft</p>
+          <p class="price">AED 7,500,000</p>
+          <a href="property-details-3.html" class="btn-small">View Details</a>
+        </div>
+      </div>
+
+      <div class="listing-card" data-location="Jumeirah Golf Estates" data-bedrooms="7" data-size="15000"
+        data-price="45000000">
+        <img src="https://images.pexels.com/photos/1571459/pexels-photo-1571459.jpeg" alt="">
+        <div class="listing-info">
+          <h2>Jumeirah Golf Estates Mansion</h2>
+          <p>7 Bed • 9 Bath • 15,000 sq.ft</p>
+          <p class="price">AED 45,000,000</p>
+          <a href="property-details-4.html" class="btn-small">View Details</a>
+        </div>
+      </div>
+
+      <div class="listing-card" data-location="Business Bay" data-bedrooms="2" data-size="1800" data-price="3200000">
+        <img src="https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg" alt="">
+        <div class="listing-info">
+          <h2>Business Bay Executive Suite</h2>
+          <p>2 Bed • 3 Bath • 1,800 sq.ft</p>
+          <p class="price">AED 3,200,000</p>
+          <a href="property-details-5.html" class="btn-small">View Details</a>
+        </div>
+      </div>
+
+      <div class="listing-card" data-location="Emaar Beachfront" data-bedrooms="4" data-size="5000"
+        data-price="12500000">
+        <img src="https://images.pexels.com/photos/208736/pexels-photo-208736.jpeg" alt="">
+        <div class="listing-info">
+          <h2>Emaar Beachfront Sky Villa</h2>
+          <p>4 Bed • 5 Bath • 5,000 sq.ft</p>
+          <p class="price">AED 12,500,000</p>
+          <a href="property-details-6.html" class="btn-small">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="no-results" id="noResults" style="display:none;">
+      No matching properties found.
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="site-width">
+      <h2>Looking for Something Exclusive?</h2>
+      <p>We offer off-market luxury properties tailored to your vision and lifestyle.</p>
+      <a href="contact.html" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="site-width footer-content">
+      <div class="footer-section">
+        <img src="logo.png" alt="Black Field Logo" style="width:120px;margin-bottom:10px;">
+        <p>Your trusted partner in luxury real estate investments and property management.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="listings.html">Listings</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact Info</h3>
+        <ul>
+          <li><a href="#">+971 58 535 9332</a></li>
+          <li><a href="#">info@blackfield.com</a></li>
+          <li><a href="#">Dubai, United Arab Emirates</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Black Field Properties. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+    const searchBtn = document.getElementById('search-btn');
+    const cards = document.querySelectorAll('.listing-card');
+    const noResults = document.getElementById('noResults');
+
+    searchBtn.addEventListener('click', () => {
+      const location = document.getElementById('location').value;
+      const bedrooms = document.getElementById('bedrooms').value;
+      const minSize = parseInt(document.getElementById('min-size').value) || 0;
+      const maxSize = parseInt(document.getElementById('max-size').value) || Infinity;
+      const minPrice = parseInt(document.getElementById('min-price').value) || 0;
+      const maxPrice = parseInt(document.getElementById('max-price').value) || Infinity;
+
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const loc = card.dataset.location;
+        const bed = parseInt(card.dataset.bedrooms);
+        const size = parseInt(card.dataset.size);
+        const price = parseInt(card.dataset.price);
+
+        const matches =
+          (!location || loc === location) &&
+          (!bedrooms || bed === parseInt(bedrooms)) &&
+          size >= minSize && size <= maxSize &&
+          price >= minPrice && price <= maxPrice;
+
+        card.style.display = matches ? 'block' : 'none';
+        if (matches) visibleCount++;
+      });
+
+      noResults.style.display = visibleCount ? 'none' : 'block';
+    });
+  </script>
+
+</body>
+
+</html>

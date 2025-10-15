@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Dubai Marina Sky Apartment | Black Field Properties</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .slider {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            height: 550px;
+        }
+
+        .slides {
+            display: flex;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+        }
+
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.6);
+            color: #d4af37;
+            border: none;
+            font-size: 2rem;
+            padding: 0 15px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .prev {
+            left: 20px;
+        }
+
+        .next {
+            right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero-section"
+        style="background:url('https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg') center/cover;">
+        <div class="hero-overlay">
+            <h1>Dubai Marina Sky Apartment</h1>
+            <p>Modern sophistication overlooking the stunning marina skyline.</p>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <div class="site-width">
+            <div class="slider">
+                <div class="slides">
+                    <img src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg" alt="Dubai Marina skyline with yachts">
+                    <img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg" alt="Stylish living room overlooking marina">
+                    <img src="https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg" alt="Balcony and pool area with marina view">
+                </div>
+                <button class="slider-btn prev">&#10094;</button><button class="slider-btn next">&#10095;</button>
+            </div>
+            <h2>Overview</h2>
+            <p>Located in Dubai Marina, this 4-bedroom apartment provides world-class amenities, private balcony, and
+                ocean views.</p>
+            <ul>
+                <li><strong>Bedrooms:</strong> 4</li>
+                <li><strong>Bathrooms:</strong> 5</li>
+                <li><strong>Price:</strong> AED 8,200,000</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="map-section"><iframe src="https://www.google.com/maps?q=dubai+marina&output=embed" width="100%"
+            height="400"></iframe></section>
+    <script>
+        const s1 = document.querySelector('.slides'), im1 = document.querySelectorAll('.slides img'), nx = document.querySelector('.next'), pr = document.querySelector('.prev');
+        let id = 0; function sl(k) { id = (k + im1.length) % im1.length; s1.style.transform = `translateX(${-id * 100}%)`; }
+        nx.onclick = () => sl(id + 1); pr.onclick = () => sl(id - 1); setInterval(() => sl(id + 1), 4000);
+    </script>
+</body>
+
+</html>
